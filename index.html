@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustCode - AI Pair Programmer for Rapid Development</title>
+    <meta name="description" content="JustCode is an AI-powered pair programmer that bridges your local IDE with LLMs. Send full project context, deploy multi-file changes, and undo/redo with a single click. Code at the speed of thought.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://achendev.github.io/justcode/"> <!-- Assuming GH pages -->
+    <meta property="og:title" content="JustCode - AI Pair Programmer for Rapid Development">
+    <meta property="og:description" content="Send full project context to your favorite LLM, deploy multi-file changes, and undo/redo with a single click.">
+    <meta property="og:image" content="https://github.com/user-attachments/assets/fcf99b3d-3cd3-4605-9918-607d389132d9"> <!-- Using the main promo image -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://achendev.github.io/justcode/">
+    <meta property="twitter:title" content="JustCode - AI Pair Programmer for Rapid Development">
+    <meta property="twitter:description" content="Send full project context to your favorite LLM, deploy multi-file changes, and undo/redo with a single click.">
+    <meta property="twitter:image" content="https://github.com/user-attachments/assets/fcf99b3d-3cd3-4605-9918-607d389132d9">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="./icons/icon48.png" alt="JustCode Logo" width="30" height="30" class="d-inline-block align-top">
+                JustCode
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://github.com/achendev/justcode" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary ms-2 text-white" href="https://chrome.google.com/webstore/detail/justcode/your-extension-id-placeholder" target="_blank"><i class="bi bi-browser-chrome"></i> Add to Chrome</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <header class="text-center mb-5 hero-section">
+            <img src="./icons/icon128.png" alt="JustCode Logo" class="logo mb-3">
+            <h1 class="display-4">Code at the Speed of Thought</h1>
+            <p class="lead">JustCode is your AI-powered pair programmer, bridging your local files with any LLM.</p>
+            <p class="lead">It introduces a new, more powerful way of wibe coding for developers and advanced users who demand full control and high-quality results.</p>
+            <p class="lead">Send full project context, deploy complex changes, and undo instantly—all with a single click.</p>
+            <a href="https://chrome.google.com/webstore/detail/justcode/your-extension-id-placeholder" target="_blank" class="btn btn-primary btn-lg mt-3">
+                <i class="bi bi-browser-chrome"></i> Add to Chrome - It's Free!
+            </a>
+            <a href="https://github.com/achendev/justcode" target="_blank" class="btn btn-outline-secondary btn-lg mt-3">
+                <i class="bi bi-github"></i> Star on GitHub
+            </a>
+        </header>
+
+        <main>
+            <section class="how-it-works">
+                <h2 class="text-center mb-4">How It Works in 8 Simple Steps</h2>
+                <div class="steps-container">
+                    <!-- Step 1 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-robot"></i></div>
+                        <div class="step-content">
+                            <h3>1. Go to Your LLM</h3>
+                            <p>Navigate to your favorite AI chat interface. We highly recommend <a href="https://aistudio.google.com/" target="_blank">Google AI Studio</a> with the Gemini 2.5 Pro model for the best results.</p>
+                            <img src="images/1.png" alt="Step 1 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-pin-angle-fill"></i></div>
+                        <div class="step-content">
+                            <h3>2. Open JustCode</h3>
+                            <p>Click the JustCode icon in your Chrome toolbar. We suggest pinning it for easy access!</p>
+                            <img src="images/2.png" alt="Step 2 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-folder2-open"></i></div>
+                        <div class="step-content">
+                            <h3>3. Select Your Project Folder</h3>
+                            <p>In the "Browser (JS) Mode", click "Select Project Folder". You may need to grant permission <strong class="text-danger">2-3 times</strong> until Chrome offers the <strong class="text-danger">"Allow on every visit"</strong> option. This is a crucial step for persistent access. <br><small>Alternatively, for more advanced control, check out the <a href="https://github.com/achendev/justcode#using-server-mode" target="_blank">Server Mode setup</a>.</small></p>
+                            <img src="images/3.png" alt="Step 3 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-box-arrow-up"></i></div>
+                        <div class="step-content">
+                            <h3>4. Get Context & Add Your Task</h3>
+                            <p>Click <strong>"Get Context"</strong>. This will load your project files into the AI's chat box. Scroll to the bottom and type your task, for example: <em>"Add a new feature that does X and Y."</em></p>
+                            <img src="images/4.png" alt="Step 4 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-funnel"></i></div>
+                        <div class="step-content">
+                            <h3>5. Filter Large Projects (If Needed)</h3>
+                            <p>If your project is large, you'll get a prompt to create an "exclude list". Just send this prompt to the AI. It will reply with a list of files to ignore. Copy this list, paste it into the "Exclude Patterns" field in your JustCode profile, and click <strong>"Get Context"</strong> again. You may need to repeat this process a few times to fine-tune your exclusions until the project size is under the limit.</p>
+                             <p class="mt-2"><small><strong>Tip:</strong> Most projects are 50k-700k tokens. If yours is larger, you likely have unneeded files that should be excluded.</small></p>
+                            <img src="images/5.png" alt="Step 5 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 6 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-box-arrow-in-down"></i></div>
+                        <div class="step-content">
+                            <h3>6. Deploy Code</h3>
+                            <p>After the AI generates its response (a bash script), simply click <strong>"Deploy Code"</strong> in the JustCode extension. The changes will be applied directly to your local files.</p>
+                            <img src="images/6.png" alt="Step 6 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 7 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
+                        <div class="step-content">
+                            <h3>7. Verify & Undo</h3>
+                            <p>Check the changes in your IDE. If the result isn't what you expected, just click <strong>"Undo"</strong>. Don't be discouraged if it's not perfect—around 15% of AI answers have minor mistakes. Refine your prompt and try again!</p>
+                            <img src="images/7.png" alt="Step 7 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                    <!-- Step 8 -->
+                    <div class="step-card">
+                        <div class="step-icon"><i class="bi bi-star-fill"></i></div>
+                        <div class="step-content">
+                            <h3>8. Support the Project</h3>
+                            <p>If you find JustCode useful, please consider supporting the project by leaving a star on <a href="https://github.com/achendev/justcode" target="_blank">GitHub repository</a>. It helps a lot! Thanks in advance!</p>
+                            <img src="images/8.png" alt="Step 8 Screenshot" class="step-screenshot">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why JustCode Section -->
+            <section class="why-justcode my-5">
+                <h2 class="text-center mb-4">Why JustCode for Wibe Coding?</h2>
+                <p class="lead text-center mb-5">
+                    JustCode introduces a new paradigm for AI-assisted development, designed for professionals who demand control, quality, and efficiency.
+                </p>
+                <div class="row">
+                    <!-- Pros Column -->
+                    <div class="col-lg-6 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title text-success"><i class="bi bi-check-circle-fill"></i> The Advantages</h4>
+                                <ul class="list-unstyled">
+                                    <li class="mb-3"><strong><i class="bi bi-window-fullscreen"></i> Unrestricted Context:</strong> By using the LLM's direct UI, you bypass API token limits. Send massive project contexts that other tools can't handle.</li>
+                                    <li class="mb-3"><strong><i class="bi bi-lightning-charge-fill"></i> Instant Onboarding:</strong> A single "Get Context" request instantly familiarizes the AI with your entire project. No more slow, piecemeal context gathering that wastes time and resources.</li>
+                                    <li class="mb-3"><strong><i class="bi bi-gem"></i> Superior Code Quality:</strong> Full context means less hallucination. The AI generates more accurate and consistent code because it sees the complete picture, not just diffs or snippets.</li>
+                                    <li><strong><i class="bi bi-bullseye"></i> One-Shot Success:</strong> Providing entire files leads to better one-shot wibe coding capabilities, reducing the need for back-and-forth corrections and improving your development velocity.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cons/Pros Column -->
+                    <div class="col-lg-6 mb-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title text-primary"><i class="bi bi-shield-check"></i> For The Professional Developer</h4>
+                                <ul class="list-unstyled">
+                                    <li class="mb-3"><strong><i class="bi bi-tools"></i> Full Control, No Magic:</strong> JustCode is for developers who want to control the process. You see the exact script the AI generates before deploying it. No hidden prompts, no magic abstractions.</li>
+                                    <li class="mb-3"><strong><i class="bi bi-diagram-3-fill"></i> Senior-Level Workflow:</strong> This approach mirrors a senior engineer's wibe coding workflow: gather full context, formulate a plan (the script), and execute it. Build and refactor with full awareness.</li>
+                                    <li><strong><i class="bi bi-journal-code"></i> Iterative & Transparent:</strong> By reviewing the AI's deployment scripts, you gain deeper insight into both your codebase and the AI's reasoning, making you a more effective developer and ensuring long-term project maintainability.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+        
+        <footer class="text-center mt-5">
+            <p>Ready to revolutionize your workflow? Get JustCode now.</p>
+            <a href="https://github.com/achendev/justcode" target="_blank" class="btn btn-outline-primary">
+                <i class="bi bi-github"></i> View on GitHub
+            </a>
+            <a href="https://chrome.google.com/webstore/detail/justcode/your-extension-id-placeholder" target="_blank" class="btn btn-primary ms-2">
+                <i class="bi bi-browser-chrome"></i> Add to Chrome
+            </a>
+            <p class="text-muted mt-3 small">&copy; 2024 JustCode. All Rights Reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

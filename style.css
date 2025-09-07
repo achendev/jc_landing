@@ -1,0 +1,185 @@
+/* Basic Setup */
+body {
+    transition: background-color 0.3s, color 0.3s;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Light Theme */
+body.light-theme {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+body.light-theme .step-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+}
+body.light-theme a {
+    color: #0d6efd;
+}
+body.light-theme .btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+body.light-theme .btn-outline-primary:hover {
+    color: #fff;
+    background-color: #0d6efd;
+}
+body.light-theme .step-screenshot {
+    border: 0px;
+}
+body.light-theme .navbar {
+    background-color: #e9ecef !important;
+}
+body.light-theme .navbar a {
+    color: #212529 !important;
+}
+
+/* Dark Theme */
+body.dark-theme {
+    background-color: #212529;
+    color: #f8f9fa;
+}
+body.dark-theme .step-card {
+    background-color: #343a40;
+    border-color: #495057;
+}
+body.dark-theme a {
+    color: #80bdff;
+}
+body.dark-theme .btn-outline-primary {
+    color: #80bdff;
+    border-color: #80bdff;
+}
+body.dark-theme .btn-outline-primary:hover {
+    color: #212529;
+    background-color: #80bdff;
+}
+body.dark-theme .step-screenshot {
+    border: 0px;
+}
+body.dark-theme .navbar-brand, body.dark-theme .nav-link {
+    color: #f8f9fa !important;
+}
+
+/* Navbar */
+.navbar {
+    padding: 1rem;
+}
+.navbar .btn {
+    padding: .375rem 1rem;
+}
+
+
+/* Hero Section */
+.hero-section {
+    padding: 3rem 0;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+}
+
+/* Main Content: Steps */
+.steps-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.step-card {
+    display: flex;
+    align-items: flex-start;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    flex: 1 1 300px;
+    min-width: 300px; /* Ensure cards don't get too squished */
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+body.dark-theme .step-card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
+}
+
+.step-icon {
+    font-size: 2rem;
+    margin-right: 1rem;
+    flex-shrink: 0;
+    width: 50px;
+    text-align: center;
+}
+
+.step-content h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.step-content p {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.step-screenshot {
+    display: block;
+    max-width: 40vh;
+    max-height: 35vh;
+    border-radius: 4px;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+    transform-origin: center;
+}
+
+.step-screenshot:hover {
+    position: relative;
+    z-index: 10;
+    transform: scale(2);
+}
+
+/* Why JustCode Section */
+.why-justcode .card {
+    border-radius: 0.5rem;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+body.light-theme .why-justcode .card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+}
+
+body.dark-theme .why-justcode .card {
+    background-color: #343a40;
+    border-color: #495057;
+    color: #f8f9fa;
+}
+
+.why-justcode .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
+body.dark-theme .why-justcode .card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
+}
+
+.why-justcode .card-title {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.why-justcode .list-unstyled li i {
+    width: 1.5em;
+    text-align: center;
+    margin-right: 0.25rem;
+}
